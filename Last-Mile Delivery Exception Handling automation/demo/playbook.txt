@@ -1,0 +1,37 @@
+DEMO POLICY — ROUTINE EVENTS
+
+Successful deliveries and depot-sort scans are routine events. Close them without customer messaging or exception escalation. Remove repeated scans before deciding which event represents the shipment.
+
+DEMO POLICY — FAILED DELIVERY ATTEMPTS
+
+On a first missed delivery, arrange another attempt. For a second failed attempt, check pickup locker eligibility. If there is no eligible locker, use RESCHEDULE. Ask the recipient to be available or provide access as appropriate. A missed recipient alone does not imply an incorrect address. Offer only confirmed delivery windows.
+
+On the third failed attempt, request supervisor review and do not promise a fourth attempt. REROUTE_TO_LOCKER can represent a planned pickup option while review is pending. If no locker is eligible, keep the package at the depot pending review. Confirm a pickup location before giving the customer its address, hours or deadline.
+
+DEMO POLICY — ADDRESS ISSUES
+
+When the driver cannot find the delivery address, pause the shipment and ask the customer to verify or correct the address. The immediate decision is RESCHEDULE after confirmation. For a standard or premium customer, allow 48 hours for a reply. A potential return after the response deadline is a separate decision and requires evidence that the deadline passed. Escalate if there is a fraud or safety concern.
+
+DEMO POLICY — DAMAGE
+
+Do not deliver severely damaged packages. Treat visible crush damage to a fragile item as potentially compromising the contents and arrange replacement. For a leaking or possibly spoiled perishable shipment, remove the package from delivery, start replacement, and escalate for supervisor review. Avoid promising an arrival date without confirmation.
+
+DEMO POLICY — REFUSALS
+
+Record an explicit customer refusal and initiate RETURN_TO_SENDER. Let the customer know they do not need to take further action. Locker pickup and home redelivery are irrelevant to a refused shipment. Escalate only if separate evidence warrants review.
+
+DEMO POLICY — WEATHER DELAYS
+
+A weather delay of more than four hours for a perishable shipment requires removal from delivery, REPLACE, and automatic supervisor review. Do not offer locker pickup or claim the package is still safe. Explain the replacement process without inventing a delivery date.
+
+DEMO POLICY — LOCKERS
+
+Check the package size and locker capacity before offering pickup. FULL lockers are ineligible. LIMITED lockers take only small packages. The demo locker network does not accept perishables. With a confirmed assignment, share the location and operating hours and explain that pickup is available for three business days. If no eligible locker is confirmed, do not invent an assignment.
+
+DEMO POLICY — COMMUNICATION
+
+Use clear, concise SMS for standard customers who prefer text. Use formal language for VIP and premium customers, respecting their preferred channel. State the approved next step and any action the customer needs to take. Mention an existing credit only if relevant. Avoid unconfirmed commitments and keep internal escalation and exception history out of the message.
+
+DEMO POLICY — ESCALATION
+
+Automatically flag third failed attempts, VIP customers with at least three recent exceptions, damaged perishables, perishable delays over four hours, and suspected fraud or safety issues for review. A standard customer with more than five exceptions in 90 days merits discretionary review for a recurring problem. Escalation is an internal flag in this demo.

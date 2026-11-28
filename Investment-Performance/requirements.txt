@@ -1,0 +1,15 @@
+# Python 3.12 was used for the course notebook.
+chromadb==1.5.9
+langchain-community==0.4.1
+langchain-chroma==1.1.0
+langchain-openai==1.2.1
+langchain-text-splitters==1.1.2
+pandas==3.0.3
+numpy==2.4.4
+scikit-learn>=1.4.0
+python-dotenv>=1.0.1
+tqdm>=4.66.0
+deepeval==4.0.2
+nbconvert>=7.16.0
+ipywidgets>=8.1.0
+ipykernel>=6.29.0

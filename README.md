@@ -11,3 +11,4 @@ dependencies, source code, and notebooks.
 | --- | --- |
 | [Wind Turbine Failure Detection](Wind-Turbine-Failure-Detection/) | Predicts wind-turbine drivetrain faults from SCADA sensor data to support condition-based maintenance. |
 | [Customer Support Ticket Intelligence](Customer-Support-Ticket-Intelligence/) | Classifies customer-support tickets and recommends the appropriate support team. |
+| [Investment Performance](Investment-Performance/) | Evaluates a financial RAG assistant that answers broker questions with cited news, price records, and SEC filings. |

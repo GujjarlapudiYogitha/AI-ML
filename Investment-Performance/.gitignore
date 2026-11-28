@@ -1,0 +1,10 @@
+.env
+.env.*
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.deepeval/
+chroma_db/
+artifacts/
+Financial_Dataset/
+*.html

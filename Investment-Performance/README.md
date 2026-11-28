@@ -23,9 +23,34 @@ The baseline was selected on validation performance. Its held-out mean was **0.8
 
 ## Run locally
 
-1. Use Python 3.12 with a virtual environment and run `python -m pip install -r requirements.txt` from this folder.
-2. Create a local `.env` with `OPENAI_API_KEY` and `OPENAI_BASE_URL` for your course or compatible API endpoint. The endpoint must support the notebook's embedding, answer, and judge models.
-3. Obtain the datasets from the course provider and place these files under `Financial_Dataset/`: `global_news.csv`, `stock_price_details.csv`, `sec_filings_10k.txt`, and `golden_benchmark_dataset.csv`.
-4. Open [the notebook](UTAIGA_Project_2_Full_Code_Notebook.ipynb) in this folder with the project environment as its kernel. Run it from the imports cell onward if you installed the dependencies in step 1. Indexing and evaluation make API calls.
+The notebook defaults to the original project dataset bundled in `Financial_Dataset/`. The results above are from the original course run.
 
-Course datasets, credentials, generated exports, local vector indexes, and evaluation artifacts stay local. Saved cell outputs are cleared from the GitHub copy because they can include passages from the course data. The tables above summarize the recorded run.
+From the repository root:
+
+```bash
+cd Investment-Performance
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+cp .env.example .env
+```
+
+On Windows PowerShell, activate with `.venv\Scripts\Activate.ps1` and copy the template with `Copy-Item .env.example .env`.
+
+1. Set `OPENAI_API_KEY` in your local `.env`. Leave `OPENAI_BASE_URL` unset for the standard OpenAI API. A custom endpoint needs to support `text-embedding-3-small`, `gpt-4o-mini`, and `gpt-4o`, including the judge's evaluation requests.
+2. Open [Investment_Analysis_RAG_Notebook.ipynb](Investment_Analysis_RAG_Notebook.ipynb) in VS Code or Jupyter with the project's virtual environment as the kernel and this folder as the working directory. Start at the imports cell if you installed dependencies above.
+3. Run through the notebook. The full workflow makes paid API calls for embedding, answer generation, GEPA, and evaluation. It saves results in `artifacts/course/` and persists indexes in `chroma_db/`.
+
+For a smaller trial, set `INVESTMENT_DATA_MODE=demo` in `.env`. The bundled demo uses fictional companies, prices, and filing excerpts and writes results to `artifacts/demo/`. The notebook's Markdown observations document the original course run. Fresh outputs report the results of the current run.
+
+## Project structure
+
+| Path | Purpose |
+| --- | --- |
+| `Investment_Analysis_RAG_Notebook.ipynb` | Data preparation, RAG, evaluation, tuning, and final inference |
+| `Financial_Dataset/` | Original news, prices, filing text, and benchmark used for the project |
+| `demo_data/` | Synthetic news, prices, filing-style text, and 20 benchmark questions |
+| `requirements.txt` | Python dependencies |
+| `.env.example` | Credential-free configuration template |
+
+The repository excludes local credentials, generated HTML exports, vector indexes, and run artifacts. The published notebook has cleared outputs so readers can generate results in their own environment.

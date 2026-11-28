@@ -1,10 +1,19 @@
 .env
 .env.*
+!.env.example
 .venv/
 .ipynb_checkpoints/
 __pycache__/
 .deepeval/
 chroma_db/
 artifacts/
-Financial_Dataset/
+
+# Keep only the four approved project inputs in the repository.
+/Financial_Dataset/*
+!/Financial_Dataset/global_news.csv
+!/Financial_Dataset/golden_benchmark_dataset.csv
+!/Financial_Dataset/sec_filings_10k.txt
+!/Financial_Dataset/stock_price_details.csv
+
 *.html
+.DS_Store

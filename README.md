@@ -13,3 +13,4 @@ dependencies, source code, and notebooks.
 | [Customer Support Ticket Intelligence](Customer-Support-Ticket-Intelligence/) | Classifies customer-support tickets and recommends the appropriate support team. |
 | [Investment Performance](Investment-Performance/) | Evaluates a financial RAG assistant that answers broker questions with cited news, price records, and SEC filings. |
 | [Last-Mile Delivery Exception Handling Automation](Last-Mile%20Delivery%20Exception%20Handling%20automation/) | Uses a multi-agent workflow to triage delivery exceptions, recommend policy-grounded actions, and draft customer notifications. |
+| [Aurora Stays Policy Q&A](Aurora%20Stays/) | Builds and evaluates a hotel policy RAG assistant that answers staff questions and displays supporting excerpts in Streamlit. |
